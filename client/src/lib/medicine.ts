@@ -40,7 +40,7 @@ export type Settings = {
 };
 
 export const ASSET_URLS = {
-  logo: "/manus-storage/pillpoint-logo_cbd1e34e.png",
+  logo: "https://static.vecteezy.com/system/resources/thumbnails/051/767/525/small/red-and-white-capsule-pill-illustration-for-medical-and-healthcare-designs-free-png.png",
   hero: "/manus-storage/pillpoint-hero-art_fa287ad5.png",
   senior: "/manus-storage/pillpoint-senior-support_b4c5d68a.png",
   schedule: "/manus-storage/pillpoint-schedule-art_da3f139b.png",
@@ -170,7 +170,7 @@ export function isEntryForToday(entry: HistoryEntry, medicineId: string, time: s
 }
 
 export function entryForToday(history: HistoryEntry[], medicineId: string, time: string) {
-  return history.find((entry) => isEntryForToday(entry, medicineId, time));
+  return history.find((isEntryForToday(entry, medicineId, time)));
 }
 
 export function makeHistoryEntry(
